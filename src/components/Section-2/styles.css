@@ -1,0 +1,35 @@
+.sec2{
+    position: absolute;
+    top: 38rem;
+    height: auto;
+}
+.img2 {
+    position: absolute;
+    left: 0;
+    width: 118.3%;
+    height: auto;
+}
+.text-2 {
+    /* position: absolute; */
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: Arial, Verdana, sans-serif;
+    opacity: 1;
+    margin-bottom: 0;
+}
+.goes-mission{
+    font-size: 48px;
+    text-shadow: 0 0 2px #555;
+    margin: 0 52px 0 0;
+}
+
+
+/* --------- Responsiveness----------- */
+/* 
+@media screen and (max-width:768px) {
+    .img2 {
+        width: 100% !important;
+    }
+} */

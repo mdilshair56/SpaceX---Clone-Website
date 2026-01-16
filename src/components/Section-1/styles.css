@@ -1,0 +1,70 @@
+.img1 {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: -99;
+}
+/* .inner-left-bottom {
+    position: absolute;
+    top: 26rem;
+    bottom: 15%;
+    left: 50px;
+    z-index: 99;
+} */
+.text-1 {
+    position: absolute;
+    top: 23rem;
+    left: 30px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: Arial, Verdana, sans-serif;
+    opacity: 1;
+    margin-bottom: 0;
+}
+ .goes-mission{
+    position: absolute;
+    top: 25rem;
+    left: 30px;
+    font-size: 48px;
+    text-shadow: 0 0 2px #555;
+    margin: 0 52px 0 0;
+}
+
+/* --------Watch-Button--------- */
+
+.watch-btn {
+    position: absolute;
+    position: absolute;
+    top: 30rem;
+    width: 12%;
+    height: 8vh;
+    left: 124px;
+    margin: 12px 0 0 0;
+    border-radius: 0% ;
+}
+.watch-text{
+    font-size: 18px;
+
+}
+
+/* --------- Responsiveness----------- */
+
+.wrapper{
+    width: 100%;
+}
+
+@media screen and (max-width:1523px) {
+    .img1 {
+        width: 100%;
+    }
+}
+@media screen and (max-width:1023px) {
+    .inner-left-bottom{
+       position: relative;
+       bottom: 9rem;
+       display: flex;
+    }
+};

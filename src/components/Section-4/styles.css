@@ -1,0 +1,21 @@
+.sec4{
+    position: absolute;
+    /* justify-content: center; */
+    top: 118rem;
+    z-index: -99;
+    background-color: black;
+    width: 100%;
+    left: 0;
+    height: 126vh;
+    right: 0;
+}
+/* .img-4{
+    z-index: -99;
+    position: absolute;
+} */
+.img4{
+    width: 44%;
+    position: absolute;
+    bottom: 0;
+    left: 26rem;
+}

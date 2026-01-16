@@ -1,0 +1,17 @@
+.sec3{
+    position: absolute;
+    top: 76rem;
+    z-index: 99;
+}
+.sec3-text{
+    font-weight: normal;
+}
+/* -------- Video -------- */
+.video1 {
+    position: absolute;
+    left: 0;
+    z-index: -99;
+    width: 108.8%;
+    /* height: 128vh; */
+    object-fit: contain;    
+}
